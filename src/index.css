@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-urdu: "Noto Nastaliq Urdu", serif;
+
+  --color-paper: #f2f2ec;
+  --color-sheet: #fbfaf5;
+  --color-ink: #152238;
+  --color-ink-soft: #35435c;
+  --color-muted: #5d6572;
+  --color-rule: #d6d3c6;
+  --color-rule-soft: #e4e1d6;
+  --color-pen: #c23b2a;
+  --color-pen-deep: #96271e;
+  --color-pen-blue: #2f5c8a;
+  --color-highlight: #f2c94c;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-paper);
+    color: var(--color-ink-soft);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-stretch: 112%;
+    letter-spacing: -0.03em;
+    line-height: 0.98;
+    color: var(--color-ink);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background-color: var(--color-pen);
+    color: var(--color-sheet);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-pen);
+    outline-offset: 3px;
+  }
+
+  [id] {
+    scroll-margin-top: 96px;
+  }
+}
+
+@layer utilities {
+  .font-poster {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-stretch: 115%;
+    letter-spacing: -0.035em;
+    line-height: 0.93;
+  }
+
+  .file-line {
+    font-family: var(--font-mono);
+    font-size: 0.625rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .paper-rules {
+    background-image: repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 31px,
+      rgba(21, 34, 56, 0.08) 31px,
+      rgba(21, 34, 56, 0.08) 32px
+    );
+  }
+
+  .stamp {
+    border: 2px solid var(--color-pen);
+    color: var(--color-pen);
+    font-family: var(--font-mono);
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Northbridge Academy",
+  "description": "BISE Lahore coaching academy in Baghbanpura Bazaar, Lahore for Matric and Inter students, with published fees and online admissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

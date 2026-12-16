@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Application Received — Northbridge Academy</title>
+    <style>
+      @media only screen and (max-width: 620px) {
+        .email-container {
+          width: 100% !important;
+        }
+        .mobile-padding {
+          padding-left: 20px !important;
+          padding-right: 20px !important;
+        }
+        .stack-column {
+          display: block !important;
+          width: 100% !important;
+          padding-bottom: 12px !important;
+        }
+      }
+    </style>
+  </head>
+  <body style="margin: 0; padding: 0; background-color: #FAF9F6; color: #141413; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased;">
+    <!-- Hidden Inbox Preheader -->
+    <div style="display: none; max-height: 0; overflow: hidden; mso-hide: all; font-size: 1px; line-height: 1px; color: #FAF9F6;">
+      We have received your Northbridge Academy submission (Ref: {{referenceId}}). Review your next steps and admissions timeline.
+    </div>
+
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color: #FAF9F6;">
+      <tr>
+        <td align="center" style="padding: 36px 16px;">
+          <!-- Main 600px Email Card -->
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="600" class="email-container" style="max-width: 600px; width: 100%; background-color: #FFFFFF; border: 1px solid #E2DFD7;">
+            <!-- Top Forest Accent Rule -->
+            <tr>
+              <td style="height: 4px; background-color: #14452F; font-size: 0; line-height: 0;">&nbsp;</td>
+            </tr>
+
+            <!-- Institutional Masthead -->
+            <tr>
+              <td class="mobile-padding" style="padding: 28px 36px 22px 36px; border-bottom: 1px solid #EFECE4;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                  <tr>
+                    <td align="left" valign="middle">
+                      <span style="font-family: Georgia, 'Times New Roman', serif; font-size: 20px; font-weight: 600; color: #141413; letter-spacing: -0.01em;">
+                        Northbridge Academy
+                      </span>
+                    </td>
+                    <td align="right" valign="middle">
+                      <span style="font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: #14452F;">
+                        Admissions Office
+                      </span>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Hero Confirmation Heading -->
+            <tr>
+              <td class="mobile-padding" style="padding: 32px 36px 20px 36px;">
+                <p style="margin: 0 0 8px 0; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; color: #5C5B55;">
+                  Submission Confirmed &middot; {{intakeTerm}}
+                </p>
+                <h1 style="margin: 0 0 18px 0; font-family: Georgia, 'Times New Roman', serif; font-size: 28px; line-height: 1.2; font-weight: 500; color: #141413;">
+                  We have received your application, {{fullName}}.
+                </h1>
+                <p style="margin: 0; font-size: 15px; line-height: 1.65; color: #3A3935;">
+                  Thank you for your interest in <strong>{{programTitle}}</strong> at Northbridge Academy. Your file has been logged by the Office of Admissions &amp; Registrar and assigned to a faculty advisor for initial review.
+                </p>
+              </td>
+            </tr>
+
+            <!-- Reference Dossier Summary Table -->
+            <tr>
+              <td class="mobile-padding" style="padding: 8px 36px 28px 36px;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color: #F2F0EB; border: 1px solid #E2DFD7;">
+                  <tr>
+                    <td style="padding: 20px 24px;">
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                        <tr>
+                          <td class="stack-column" width="50%" valign="top" style="padding-bottom: 14px;">
+                            <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: #6B6A63; margin-bottom: 4px;">
+                              Reference Code
+                            </div>
+                            <div style="font-family: 'Courier New', Courier, monospace; font-size: 14px; font-weight: 700; color: #14452F;">
+                              {{referenceId}}
+                            </div>
+                          </td>
+                          <td class="stack-column" width="50%" valign="top" style="padding-bottom: 14px;">
+                            <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: #6B6A63; margin-bottom: 4px;">
+                              Date Logged
+                            </div>
+                            <div style="font-size: 14px; font-weight: 500; color: #141413;">
+                              {{submittedAt}}
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="stack-column" width="50%" valign="top">
+                            <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: #6B6A63; margin-bottom: 4px;">
+                              Intended Program
+                            </div>
+                            <div style="font-size: 14px; font-weight: 600; color: #141413;">
+                              {{programTitle}}
+                            </div>
+                          </td>
+                          <td class="stack-column" width="50%" valign="top">
+                            <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: #6B6A63; margin-bottom: 4px;">
+                              Entry Term
+                            </div>
+                            <div style="font-size: 14px; font-weight: 500; color: #141413;">
+                              {{intakeTerm}}
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Next Steps Sequence -->
+            <tr>
+              <td class="mobile-padding" style="padding: 0 36px 28px 36px;">
+                <h2 style="margin: 0 0 16px 0; font-family: Georgia, 'Times New Roman', serif; font-size: 19px; font-weight: 500; color: #141413; border-bottom: 1px solid #EFECE4; padding-bottom: 10px;">
+                  What Happens Next
+                </h2>
+
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                  <tr>
+                    <td width="34" valign="top" style="padding: 6px 0; font-family: 'Courier New', Courier, monospace; font-size: 12px; font-weight: 700; color: #14452F;">
+                      01.
+                    </td>
+                    <td valign="top" style="padding: 6px 0 14px 0;">
+                      <div style="font-size: 14px; font-weight: 600; color: #141413; margin-bottom: 2px;">
+                        Advisor Assignment &amp; Portfolio Link
+                      </div>
+                      <div style="font-size: 13px; line-height: 1.55; color: #52514C;">
+                        Within two business days, an admissions advisor will email your secure upload link for secondary transcripts and work samples.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td width="34" valign="top" style="padding: 6px 0; font-family: 'Courier New', Courier, monospace; font-size: 12px; font-weight: 700; color: #14452F;">
+                      02.
+                    </td>
+                    <td valign="top" style="padding: 6px 0 14px 0;">
+                      <div style="font-size: 14px; font-weight: 600; color: #141413; margin-bottom: 2px;">
+                        Faculty Seminar Conversation
+                      </div>
+                      <div style="font-size: 13px; line-height: 1.55; color: #52514C;">
+                        Shortlisted candidates are invited to a 25-minute conversation with two department faculty members in person or via video.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td width="34" valign="top" style="padding: 6px 0; font-family: 'Courier New', Courier, monospace; font-size: 12px; font-weight: 700; color: #14452F;">
+                      03.
+                    </td>
+                    <td valign="top" style="padding: 6px 0 4px 0;">
+                      <div style="font-size: 14px; font-weight: 600; color: #141413; margin-bottom: 2px;">
+                        Admission &amp; Endowment Aid Letter
+                      </div>
+                      <div style="font-size: 13px; line-height: 1.55; color: #52514C;">
+                        Every offer of admission includes an itemized merit and need-based grant breakdown prior to your enrollment decision.
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Primary CTA Button -->
+            <tr>
+              <td class="mobile-padding" style="padding: 0 36px 32px 36px;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td align="center" style="background-color: #14452F; border-radius: 5px;">
+                      <a href="{{portalUrl}}" target="_blank" rel="noopener noreferrer" style="display: inline-block; padding: 13px 26px; font-size: 14px; font-weight: 600; color: #FFFFFF; text-decoration: none;">
+                        Explore Tuition &amp; Program Details &rarr;
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Key Deadlines Strip -->
+            <tr>
+              <td class="mobile-padding" style="padding: 18px 36px; background-color: #FAF9F6; border-top: 1px solid #EFECE4; border-bottom: 1px solid #EFECE4;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                  <tr>
+                    <td style="font-size: 12px; color: #5C5B55; line-height: 1.6;">
+                      <strong style="color: #141413;">2026 Key Dates:</strong>
+                      Fall Priority Deadline &mdash; May 15, 2026 &middot;
+                      Aid Award Letters &mdash; June 10, 2026 &middot;
+                      Fall Convocation &mdash; Sept 08, 2026
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Sign-Off & Registrar Contact -->
+            <tr>
+              <td class="mobile-padding" style="padding: 28px 36px 32px 36px;">
+                <p style="margin: 0 0 12px 0; font-size: 14px; line-height: 1.6; color: #3A3935;">
+                  If you would like to observe a studio critique or amend your submission, reply directly to this message or quote reference <strong style="font-family: 'Courier New', Courier, monospace; color: #141413;">{{referenceId}}</strong> when calling our office.
+                </p>
+                <p style="margin: 0; font-size: 14px; color: #141413; font-weight: 600;">
+                  Warm regards,<br />
+                  <span style="font-family: Georgia, 'Times New Roman', serif; font-weight: 500; color: #14452F;">Office of Admissions &amp; Registrar</span>
+                </p>
+              </td>
+            </tr>
+          </table>
+
+          <!-- Quiet Institutional Footer -->
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="600" class="email-container" style="max-width: 600px; width: 100%;">
+            <tr>
+              <td style="padding: 20px 16px; text-align: center; font-size: 12px; line-height: 1.6; color: #6B6A63;">
+                Northbridge Academy &middot; Quadrangle Hall, 148 Beacon Hill Road, Cambridge, MA 02138<br />
+                +1 (617) 555-0194 &middot; admissions@northbridgeacademy.edu
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
