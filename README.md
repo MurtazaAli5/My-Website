@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Northbridge Academy Website
 
 An editorial, multi-page institutional website for **Northbridge Academy**, structured around five primary sections:
@@ -20,3 +21,6 @@ Build for production:
 ```bash
 npm run build
 ```
+=======
+# My-Website
+>>>>>>> 4d745ceede76503de3d0f5c1720b968e556753f6
